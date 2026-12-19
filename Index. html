@@ -207,7 +207,7 @@ function update(dt){
   camera.lookAt(bus.position.x,bus.position.y+1.8,bus.position.z+8);
  }
  speedEl.innerHTML=Math.round(speed)+' <small style="font-size:12px">KM/H</small>';
- gearEl.textContent=speed<1?'N':speed<35?'1':speed<65?'2':'3';
+ gearEl.textContent=speed<1?'N':speed<37?'1':speed<65?'2':'3';
 }
 let last=performance.now();
 function loop(now){requestAnimationFrame(loop);const dt=Math.min((now-last)/1000,.04);last=now;update(dt);renderer.render(scene,camera)}
